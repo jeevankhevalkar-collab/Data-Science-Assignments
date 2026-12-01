@@ -1,0 +1,6 @@
+merge_number,cluster_1,cluster_2,merge_distance,new_size
+1,Toilet Cleaner,Tissue Pack,0.043948860310706724,2
+2,Potato Chips,Chikki,0.07884862324194873,2
+3,Toothpaste,Toilet Cleaner + Tissue Pack,0.09298568929420663,3
+4,Sooji,Jaggery,0.11383856490520551,2
+5,Noodles,Rusk,0.12409030854864951,2
