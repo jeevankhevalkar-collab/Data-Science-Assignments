@@ -1,0 +1,13 @@
+M9-A1 Assessment folder
+- section_A_answers.md: answers to all 6 Section A questions
+- task1_delivery_dashboard.py: Section B Task 1
+- task2_delivery_prediction.py: Section B Task 2
+- train_delivery_model.py: creates delivery_model.pkl required by Task 2
+- train_demand_model.py: Section B Task 3; trains ANN and saves model/history
+- task4_demand_inference.py: Section B Task 4
+- capstone_app.py + pages/: Section C multi-page app
+- section_D_ai_original.py: intentionally imperfect AI draft for comparison
+- section_D_corrected.py: corrected Section D solution
+- section_D_prompt_and_note.md: prompt and correction note
+- sample_delivery_data.csv: sample CSV for testing
+- requirements.txt and README.md: setup and run instructions

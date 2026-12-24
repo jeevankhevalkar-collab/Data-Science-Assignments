@@ -1,0 +1,11 @@
+order_id,city,restaurant,delivery_time_min,order_value_rs,hour_of_day,day_of_week,temperature_celsius
+1,Surat,Spice Hub,28,450,12,1,31
+2,Surat,Food Corner,35,320,19,2,33
+3,Ahmedabad,Urban Tadka,24,520,13,3,29
+4,Vadodara,Spice Hub,42,280,21,4,35
+5,Surat,Urban Tadka,31,610,20,5,32
+6,Ahmedabad,Food Corner,26,390,11,0,28
+7,Vadodara,Urban Tadka,38,700,18,6,36
+8,Surat,Food Corner,22,250,10,2,30
+9,Ahmedabad,Spice Hub,33,480,17,3,34
+10,Vadodara,Food Corner,29,560,14,1,27
