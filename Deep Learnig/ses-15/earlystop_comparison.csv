@@ -1,0 +1,3 @@
+model,stopped_epoch,epochs_saved,best_val_loss
+Plain 150 Epochs,150,0,0.23438429832458496
+Early Stopping,11,139,0.23438429832458496

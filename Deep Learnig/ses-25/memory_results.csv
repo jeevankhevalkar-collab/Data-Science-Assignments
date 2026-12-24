@@ -1,0 +1,5 @@
+sequence_length,model,validation_accuracy
+10,SimpleRNN,1.0
+10,LSTM,0.9816666841506958
+30,SimpleRNN,0.9983333349227905
+30,LSTM,0.9399999976158142

@@ -1,0 +1,6 @@
+TensorFlow Device Report
+========================
+TensorFlow Version: 2.22.0
+Physical Devices: [PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')]
+/CPU:0 - 10 matmul calls: 0.4010 seconds
+GPU not detected. GPU benchmark skipped.

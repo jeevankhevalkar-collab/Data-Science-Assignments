@@ -1,0 +1,2 @@
+best_optimizer,best_schedule,RMSE,R2
+SGD_Momentum,Constant LR,54.35994494126045,0.4795676745721681

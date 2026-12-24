@@ -1,0 +1,5 @@
+Model,Actual_Parameters,Formula_Parameters
+SimpleRNN(32),1088,
+LSTM(32),4352,4352.0
+GRU(32),3360,
+"GRU(32, reset_after=False)",3264,3264.0

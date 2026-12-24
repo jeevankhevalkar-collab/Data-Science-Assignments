@@ -1,0 +1,3 @@
+Model,Test_Accuracy_Mean,Test_Accuracy_Std,Test_F1_Mean,Test_F1_Std,Seconds_Per_Epoch_Mean,Seconds_Per_Epoch_Std
+GRU,1.0,0.0,1.0,0.0,0.4431716777849943,0.019201901343666748
+LSTM,1.0,0.0,1.0,0.0,0.5821611444569297,0.008623245380294525

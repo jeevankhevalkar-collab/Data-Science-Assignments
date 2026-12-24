@@ -1,0 +1,6 @@
+{
+    "input_layer": "linear",
+    "hidden_layer_1": "leaky_relu",
+    "hidden_layer_2": "gelu",
+    "output_layer": "softmax"
+}

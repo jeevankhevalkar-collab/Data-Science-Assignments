@@ -1,0 +1,4 @@
+model,test_MAE_people
+SimpleRNN(16),21.8102970123291
+Naive - same hour yesterday,33.30277633666992
+Naive - previous hour,38.36127853393555
