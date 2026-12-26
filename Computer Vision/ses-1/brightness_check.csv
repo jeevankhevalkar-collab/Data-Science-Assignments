@@ -1,0 +1,7 @@
+filename,mean_brightness,predicted,actual
+room_on_1.jpg,158.03757095336914,ON,ON
+room_on_2.jpg,155.66325505574545,ON,ON
+room_on_3.jpg,158.17060979207358,ON,ON
+room_off_1.jpg,53.99989573160807,OFF,OFF
+room_off_2.jpg,44.257128397623696,OFF,OFF
+room_off_3.jpg,36.12283579508463,OFF,OFF
